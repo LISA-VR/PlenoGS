@@ -1,0 +1,48 @@
+name: full_rabbit_optimized
+strategy:
+  type: default
+  absgrad: true
+  grow_grad2d: 0.0001
+  grow_scale2d: 0.02
+  prune_scale2d: 50
+  grow_scale3d: 0.01
+  reset_every: 500
+data_dir: ./data/pleno/rabbit
+result_dir: ./results/experiments/pleno/full_rabbit_optimized_no_scale/
+test_every: 20
+normalize_world_space: true
+camera_model: plenoptic
+batch_size: 1
+max_steps: 3000
+eval_steps:
+- 500
+- 1000
+- 2000
+- 3000
+save_steps:
+- 500
+- 1000
+- 2000
+- 3000
+save_ply: true
+ply_steps:
+- 1000
+- 3000
+# added parameters
+depth_loss: false
+depth_lambda: 0.02
+lens_ray: 6
+disparity_max: 14.4
+pitch: false
+images_to_exclude:
+- camera_7.png
+- camera_8.png
+backend: cuda
+tile_size: 32
+scale_reg: 0
+max_scale_reg: 0
+max_scale_threshold: 0
+anisotropy_reg: 0
+max_anisotropy_ratio: 0
+
+

@@ -1,0 +1,94 @@
+name: solo_Fujita_img0
+strategy:
+  type: default
+  absgrad: true
+  # prune_scale2d: 0.1
+  prune_scale3d: 0.1
+  grow_scale3d: 0.01
+  # grow_scale2d: 0.02
+  # grow_grad2d: 0.0005
+  # reset_every: 500
+  grow_grad2d: 0.0001
+  grow_scale2d: 0.02
+  prune_scale2d: 50
+  grow_scale3d: 0.01
+  reset_every: 500
+data_dir: ./data/pleno/Fujita
+result_dir: ./results/experiments/pleno/solo_fujita_img0_3/
+test_every: 20
+normalize_world_space: true
+camera_model: plenoptic
+batch_size: 1
+max_steps: 3000
+eval_steps:
+- 500
+- 1000
+- 1500
+- 3000
+save_steps:
+- 500
+- 1000
+- 1500
+- 3000
+save_ply: true
+ply_steps:
+- 1000
+- 3000
+# added parameters
+depth_loss: false
+depth_lambda: 0.02
+lens_ray: 6
+disparity_max: 14.4
+pitch: false
+images_to_exclude:
+# - camera_0.png
+- camera_1.png
+- camera_2.png
+- camera_3.png
+- camera_4.png
+- camera_5.png
+- camera_6.png
+- camera_7.png
+- camera_8.png
+- camera_9.png
+- camera_10.png
+- camera_11.png
+- camera_12.png
+- camera_13.png
+- camera_14.png
+- camera_15.png
+- camera_16.png
+- camera_17.png
+- camera_18.png
+- camera_19.png
+
+- camera_20.png
+
+- camera_21.png
+- camera_22.png
+- camera_23.png
+- camera_24.png
+- camera_25.png
+- camera_26.png
+- camera_27.png
+- camera_28.png
+- camera_29.png
+- camera_30.png
+- camera_31.png
+- camera_32.png
+- camera_33.png
+- camera_34.png
+- camera_35.png
+- camera_36.png
+- camera_37.png
+- camera_38.png
+- camera_39.png
+backend: cuda
+tile_size: 32
+scale_reg: 0.4
+max_scale_reg: 5
+max_scale_threshold: 0.003
+anisotropy_reg: 0.00
+max_anisotropy_ratio: 0.0
+
+

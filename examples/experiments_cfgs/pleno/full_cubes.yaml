@@ -1,0 +1,44 @@
+name: full_cubes
+strategy:
+  type: default
+  absgrad: true
+  grow_grad2d: 0.0001
+  grow_scale2d: 0.02
+  prune_scale2d: 50
+  grow_scale3d: 0.01
+  reset_every: 500
+data_dir: ./data/pleno/cubes
+result_dir: ./results/experiments/pleno/cubes2/
+test_every: 1000
+normalize_world_space: true
+camera_model: plenoptic
+batch_size: 1
+max_steps: 3000
+eval_steps:
+- 500
+- 1000
+- 2999
+save_steps:
+- 500
+- 1000
+- 2999
+save_ply: false
+ply_steps:
+- 1000
+- 2999
+# added parameters
+depth_loss: false
+depth_lambda: 0.02
+lens_ray: 6
+disparity_max: 14.4
+pitch: false
+images_to_exclude:
+backend: cuda
+tile_size: 32
+scale_reg: 0
+max_scale_reg: 5
+max_scale_threshold: 0.003
+anisotropy_reg: 0
+max_anisotropy_ratio: 0
+
+

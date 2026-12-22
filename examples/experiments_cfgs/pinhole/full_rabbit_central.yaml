@@ -1,0 +1,69 @@
+name: full_rabbit_central_view
+strategy:
+  type: default
+  # absgrad: true
+  # grow_grad2d: 0.0002
+  # grow_scale2d: 0.05
+  # prune_scale2d: 0.15
+  # grow_scale3d: 0.01
+  # reset_every: 3000
+data_dir: ./data/rabbit_5x5_center
+result_dir: ./results/experiments/pinhole/full_rabbit_same_central_view/
+test_every: 1000
+normalize_world_space: true
+camera_model: pinhole
+batch_size: 1
+max_steps: 7000
+images_to_exclude:
+- Cam_000_image_013
+- Cam_001_image_013
+- Cam_002_image_013
+- Cam_003_image_013
+- Cam_004_image_013
+- Cam_005_image_013
+- Cam_006_image_013
+- Cam_007_image_013
+- Cam_012_image_013
+- Cam_013_image_013
+- Cam_014_image_013
+- Cam_015_image_013
+- Cam_016_image_013
+- Cam_017_image_013
+- Cam_018_image_013
+- Cam_019_image_013
+- Cam_020_image_013
+- Cam_024_image_013
+- Cam_025_image_013
+
+eval_steps:
+- 500
+- 1000
+- 3000
+- 7000
+save_steps:
+- 500
+- 1000
+- 3000
+- 7000
+save_ply: false
+ply_steps:
+- 1000
+- 3000
+- 7000
+# added parameters
+depth_loss: false
+depth_lambda: 0.02
+lens_ray: 6
+disparity_max: 14.4
+pitch: false
+images_to_exclude:
+
+backend: cuda
+tile_size: 32
+scale_reg: 0.0
+max_scale_reg: 0
+max_scale_threshold: 0
+anisotropy_reg: 0.00
+max_anisotropy_ratio: 0
+
+

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
   <!-- Primary Meta Tags -->
-  <meta name="title" content="PlenoGS - Bienfait Alexandre">
+  <meta name="title" content="PlenoGS - Alexandre Bienfait">
   <meta name="description" content="We present PlenoGS, a method that
 adapts the 3DGS framework to train directly on raw plenoptic
 images. We derive a differentiable plenoptic projection model
@@ -13,23 +13,23 @@ that maps 3D Gaussians through both the main lens and the
 micro-lens array, and introduce a microlens-aware rasterization
 stage.">
   <meta name="keywords" content="Gaussian Splatting, Plenoptic, Light Field, novel view synthesis, computer vision, AI">
-  <meta name="author" content="Bienfait Alexandre, Sarah Dury, Daniele Bonatto">
+  <meta name="author" content="Alexandre Bienfait, Sarah Dury, Daniele Bonatto">
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Laboratory of Image Synthesis and Analysis">
-  <meta property="og:title" content="PlenoGS: Plenoptic Gaussian Splatting for Novel View Synthesis">
+  <meta property="og:title" content="PlenoGS: Direct 3D Gaussian Splatting Training from Plenoptic Camera Images">
   <meta property="og:description" content="We present PlenoGS, a method that adapts the 3DGS framework to train directly on raw plenoptic images. We derive a differentiable plenoptic projection model that maps 3D Gaussians through both the main lens and the micro-lens array, and introduce a microlens-aware rasterization stage.">
-  <meta property="og:url" content="https://github.com/LISA-VR/PlenoGS">
+  <meta property="og:url" content="https://lisa-vr.github.io/PlenoGS/">
   <meta property="og:image" content="https://lisa-vr.github.io/PlenoGS/static/images/social_preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Direct 3D Gaussian Splatting Training
 from Plenoptic Camera Images - Research Preview">
-  <meta property="article:published_time" content="2026-06-26T00:00:00.000Z">
-  <meta property="article:author" content="Bienfait Alexandre">
+  <meta property="article:published_time" content="2026-09-28T00:00:00.000Z">
+  <meta property="article:author" content="Alexandre Bienfait">
   <meta property="article:section" content="Research">
   <meta property="article:tag" content="Gaussian Splatting">
   <meta property="article:tag" content="Plenoptic">
@@ -38,14 +38,13 @@ from Plenoptic Camera Images - Research Preview">
   <meta property="article:tag" content="computer vision">
 
   <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PlenoGS: Plenoptic Gaussian Splatting for Novel View Synthesis">
+  <meta name="citation_title" content="PlenoGS: Direct 3D Gaussian Splatting Training from Plenoptic Camera Images">
   <meta name="citation_author" content="Bienfait, Alexandre">
   <meta name="citation_author" content="Dury, Sarah">
   <meta name="citation_author" content="Bonatto, Daniele">
   <meta name="citation_publication_date" content="2026">
   <meta name="citation_conference_title" content="EUVIP 2026">
-  <!-- TODO: Update PDF URL -->
-  <!-- <meta name="citation_pdf_url" content="https://dipot.ulb.ac.be/dspace/bitstream/2013/408743/3/ECCV_2026_dDIBR_ARMAND_LOSFELD.pdf"> -->
+  <meta name="citation_pdf_url" content="https://dipot.ulb.ac.be/dspace/bitstream/2013/415326/3/PlenoGS___Euvip_paper.pdf">
   
   <!-- Additional SEO -->
   <meta name="theme-color" content="#2563eb">
@@ -101,7 +100,7 @@ from Plenoptic Camera Images - Research Preview">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
-    "headline": "PlenoGS: Plenoptic Gaussian Splatting for Novel View Synthesis",
+    "headline": "PlenoGS: Direct 3D Gaussian Splatting Training from Plenoptic Camera Images",
     "description": "We present PlenoGS, a method that adapts the 3DGS framework to train directly on raw plenoptic images. We derive a differentiable plenoptic projection model that maps 3D Gaussians through both the main lens and the micro-lens array, and introduce a microlens-aware rasterization stage.",
     "author": [
       {
@@ -114,7 +113,7 @@ from Plenoptic Camera Images - Research Preview">
       },
       {
         "@type": "Person",
-        "name": "Sarah Dury ",
+        "name": "Sarah Dury",
         "affiliation": {
           "@type": "Organization",
           "name": "Laboratory of Image Synthesis and Analysis (LISA), Université Libre de Bruxelles (ULB)"
@@ -127,41 +126,26 @@ from Plenoptic Camera Images - Research Preview">
           "@type": "Organization",
           "name": "Laboratory of Image Synthesis and Analysis (LISA), Université Libre de Bruxelles (ULB)"
         }
-      },
+      }
     ],
-    "datePublished": "2026-06-27",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Springer Nature (ECCV)"
+    "datePublished": "2026-09-28",
+    "isPartOf": {
+      "@type": "PublicationIssue",
+      "name": "14th European Conference on Visual Information Processing (EUVIP 2026)"
     },
-    "url": "https://lisa-vr.github.io/PlenoGS/", 
+    "url": "https://lisa-vr.github.io/PlenoGS/",
+    "sameAs": "https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/415326/Details",
     "image": "https://lisa-vr.github.io/PlenoGS/static/images/social_preview.png",
     "keywords": [
       "Gaussian Splatting",
       "Plenoptic",
       "Light Field",
       "novel view synthesis",
-      "computer vision",
+      "computer vision"
     ],
-    "abstract": "Plenoptic cameras capture the full spatial and angular distribution of incoming light in a single acquisition, encoding
-multiple viewpoints within one image. Despite recent advances
-in novel view synthesis through 3D Gaussian Splatting (3DGS),
-existing pipelines assume conventional cameras and require
-an intermediate step of sub-aperture image extraction before
-training on plenoptic images. We present PlenoGS, a method that
-adapts the 3DGS framework to train directly on raw plenoptic
-images. We derive a differentiable plenoptic projection model
-that maps 3D Gaussians through both the main lens and the
-micro-lens array, and introduce a microlens-aware rasterization
-stage. Our results show that training directly on the plenoptic raw
-data better exploits the inherent multi-view angular information
-of plenoptic cameras, yielding improved 3D scene perception
-compared to models trained on extracted pinhole equivalents,
-notably with a single input image.",
-    "citation": "@inbook{diffdibr_eccv_2026,title={$\partial$DIBR: Differentiable Depth Image-based Rendering for Fast Novel View Synthesis}\nauthor={Losfeld, Armand and Dury, Sarah and Lafruit, Gauthier and Teratani, Mehrdad and Bonatto, Daniele}\nbooktitle={Computer Vision – ECCV 2026},\npublisher={Springer Nature},\nyear={2026},\n}",
+    "abstract": "Plenoptic cameras capture the full spatial and angular distribution of incoming light in a single acquisition, encoding multiple viewpoints within one image. Despite recent advances in novel view synthesis through 3D Gaussian Splatting (3DGS), existing pipelines assume conventional cameras and require an intermediate step of sub-aperture image extraction before training on plenoptic images. We present PlenoGS, a method that adapts the 3DGS framework to train directly on raw plenoptic images. We derive a differentiable plenoptic projection model that maps 3D Gaussians through both the main lens and the micro-lens array, and introduce a microlens-aware rasterization stage. Our results show that training directly on the plenoptic raw data better exploits the inherent multi-view angular information of plenoptic cameras, yielding improved 3D scene perception compared to models trained on extracted pinhole equivalents, notably with a single input image.",
     "isAccessibleForFree": true,
-    "license": "https://www.gnu.org/licenses/agpl-3.0.html",
-    "mainEntity": {
+    "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://lisa-vr.github.io/PlenoGS/"
     },
@@ -171,15 +155,15 @@ notably with a single input image.",
         "name": "Gaussian Splatting"
       },
       {
-        "@type": "Thing", 
+        "@type": "Thing",
         "name": "Novel View Synthesis"
       },
       {
-        "@type": "Thing", 
+        "@type": "Thing",
         "name": "Plenoptic Cameras"
       },
       {
-        "@type": "Thing", 
+        "@type": "Thing",
         "name": "Computer Vision"
       }
     ]
@@ -193,12 +177,11 @@ notably with a single input image.",
     "@type": "Organization",
     "name": "Laboratory of Image Synthesis and Analysis (LISA), Université Libre de Bruxelles (ULB)",
     "url": "https://lisa.polytech.ulb.be/",
-    "logo": "https://lisa-vr.github.io/ddibr/static/images/favicon-ulb.png",
+    "logo": "https://lisa-vr.github.io/PlenoGS/static/images/favicon-ulb.png",
     "sameAs": [
-      "https://github.com/Seazs",
       "https://github.com/LISA-VR",
       "https://gitlab.ulb.be/lisa",
-      "https://gitlab.ulb.be/lisa/vr",
+      "https://gitlab.ulb.be/lisa/vr"
     ]
   }
   </script>
@@ -244,7 +227,7 @@ notably with a single input image.",
           </div>
           <i class="fas fa-external-link-alt"></i>
         </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
+        <a href="https://doi.org/10.1007/s11263-025-02612-2" class="work-item" target="_blank">
           <div class="work-info">
             <h5>Structure-from-motion in micro-image domain for uncalibrated plenoptic 2.0 cameras</h5>
             <p>We introduce a structure-from-motion method specifically designed to process the raw micro-images captured by plenoptic 2.0 cameras.</p>
@@ -265,7 +248,7 @@ notably with a single input image.",
             <h1 class="title is-1 publication-title">PlenoGS: Direct 3D Gaussian Splatting Training from Plenoptic Camera Images</h1>
             <div class="is-size-5 publication-authors">
               <span class="author-block">
-                <a href="" target="_blank">Bienfait Alexandre</a><sup>&dagger;</sup>,</span>
+                <a href="https://github.com/Seazs" target="_blank">Alexandre Bienfait</a><sup>&dagger;</sup>,</span>
                 <span class="author-block">
                   <a href="https://orcid.org/0000-0003-1667-8177" target="_blank">Sarah Dury</a><sup>&dagger;</sup>,</span>
                   <span class="author-block">
@@ -280,12 +263,12 @@ notably with a single input image.",
                   <div class="column has-text-centered">
                     <div class="publication-links">
                       <span class="link-block">
-                        <a href="https://dipot.ulb.ac.be/dspace/bitstream/2013/408743/3/EUVIP_2026_PlenoGS.pdf" target="_blank"
+                        <a href="https://dipot.ulb.ac.be/dspace/bitstream/2013/415326/3/PlenoGS___Euvip_paper.pdf" target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
                         <span class="icon">
                           <i class="fas fa-file-pdf"></i>
                         </span>
-                        <span>Paper (Comming Soon)</span>
+                        <span>Paper</span>
                       </a>
                     </span>
                     
@@ -318,7 +301,7 @@ notably with a single input image.",
                       <span class="icon">
                         <i class="fab fa-github"></i>
                       </span>
-                      <span>Code (Coming Soon)</span>
+                      <span>Code</span>
                       </a>
                   </span>
                   
@@ -348,14 +331,16 @@ notably with a single input image.",
   <div class="container is-max-desktop">
     <div class="hero-body">
       
-    <video poster="" id="tree" autoplay controls muted loop width="49%" preload="metadata" style="float: left top;">
+      <div style="display: flex; gap: 2%; margin-bottom: 1rem;">
+      <video autoplay controls muted loop playsinline preload="metadata" style="flex: 1.809 1 0; min-width: 0;">
         <source src="static/videos/plenoptic_rendering.mp4" type="video/mp4">
       </video>
-      <video poster="" id="tree" autoplay controls muted loop width="49%" preload="metadata" style="float: left top;">
+      <video autoplay controls muted loop playsinline preload="metadata" style="flex: 1.329 1 0; min-width: 0;">
         <source src="static/videos/pinhole_rendering.mp4" type="video/mp4">
       </video>
+      </div>
       <h2 class="subtitle has-text-centered">
-        Plenoptic and pinhole renderings of a 3D Gaussian Splatting 
+        Plenoptic (left) and pinhole (right) renderings of a 3D Gaussian Splatting model
       </h2>
     </div>
   </div>
@@ -417,7 +402,7 @@ notably with a single input image.
                     <br>
                     <span style="text-align: left; display: block;">A plenoptic image is a single image captured by a plenoptic camera that contains both spatial and angular information of the scene. It allows for post-capture refocusing, depth estimation, and novel view synthesis.</span>
                 </p>
-                <img src="static/images/rabbit_pleno.png" alt="Plenoptic Image" loading="lazy" style="width: 50%; height: 50%; float: center; margin-left: 4cm;""/>
+                <img src="static/images/rabbit_pleno.png" alt="Plenoptic Image" loading="lazy" style="display: block; width: 50%; margin: 0 auto;"/>
               </div>
             </div>
           </div>
@@ -457,40 +442,44 @@ notably with a single input image.
                 <br>
                 We derive a differentiable plenoptic projection model that maps 3D Gaussians through both the main lens and the micro-lens array.
             </p>
-            <img src="static/images/projection_gaussian.png" alt="projection_model" loading="lazy"/>
+            <img src="static/images/projection_gaussian.png" alt="Plenoptic projection model and equations" loading="lazy"/>
           </div>
           <div class="column is-full">
             <p style="text-align: left; margin-bottom: 1cm;">
                 <br>
                 <b style="font-size: 15pt!important;">2. Mapping Gaussians to Microlenses</b>
                 <br>
-                Microlenses array can contain thousands of microlenses, making it computationally expensive to compute the contribution of each Gaussian to every microlens.
+                A microlens array can contain thousands of microlenses, making it computationally expensive to compute the contribution of each Gaussian to every microlens.
                 <br>
                 To address this, we introduce a mapping strategy that efficiently determines in which microlenses each Gaussian is projected.
                 <br>
                 We find the closest microlens to the virtual Gaussian projected through the main lens, and then we consider a local neighborhood of microlenses around this closest microlens to compute the contributions of the Gaussian.
               </p>
-            <img src="static/images/closest_microlens3D.png" alt="projection_model" loading="lazy"/>
+            <img src="static/images/closest_microlens3D.png" alt="Gaussian projected through the microlenses within radius R" loading="lazy"/>
           </div>
           <div class="column is-full">
             <p style="text-align: left; margin-bottom: 1cm;">
                 <br>
                 <b style="font-size: 15pt!important;">3. Practical implementation</b>
                 <br>
-                Our method improves the reconstruction of dense scene structure and fine geometric details compared to standard pinhole-based baselines, especially when only a single plenoptic acquisition is available. The following examples illustrate how the raw plenoptic signal is exploited to recover sharper, more consistent novel views.
+                The parameter R sets how many microlenses each Gaussian is projected through. If R is too low, the micro-images are not fully covered and the rendering becomes sparse. If it is too high, the projections spill over into the neighboring micro-images. We therefore choose R large enough to cover the sensor, and limit each projection to its own micro-image with a differentiable round mask.
             </p>
             <div class="columns is-centered is-variable is-4">
               <div class="column is-3">
-                <img src="static/images/scheme_hex.png" alt="PlenoGS vs Gaussian Splatting result 1" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+                <img src="static/images/scheme_hex.png" alt="Diagram of an object projected in neighboring microlenses" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+                <p class="is-size-7" style="margin-top: 0.5rem;">(a) R = 2: an object is projected in the closest microlens and its direct neighbors.</p>
               </div>
               <div class="column is-3">
-                <img src="static/images/hex_r2.png" alt="PlenoGS vs novel view synthesis result 2" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+                <img src="static/images/hex_r2.png" alt="Rendering with R = 2" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+                <p class="is-size-7" style="margin-top: 0.5rem;">(b) R = 2: not enough to cover the sensor.</p>
               </div>
               <div class="column is-3">
-                <img src="static/images/hexr3.png" alt="Existing novel view synthesis comparison 3" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+                <img src="static/images/hexr3.png" alt="Rendering with R = 3, without mask" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+                <p class="is-size-7" style="margin-top: 0.5rem;">(c) R = 3: projections overlap across micro-images.</p>
               </div>
               <div class="column is-3">
-                <img src="static/images/hexr3masked.png" alt="Existing novel view synthesis comparison 4" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+                <img src="static/images/hexr3masked.png" alt="Rendering with R = 3 and a round mask" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+                <p class="is-size-7" style="margin-top: 0.5rem;">(d) R = 3 with the round mask: full coverage, limited overlap.</p>
               </div>
             </div>
           </div>
@@ -500,14 +489,14 @@ notably with a single input image.
 </section>
 
 <section class="section">
-  <div class="container is-max-desktop">
+  <div class="container">
     <h2 class="title is-3" style="text-align: center;">Metrics</h2>
     <div class="columns is-variable is-5 is-multiline">
       <div class="column is-12-mobile is-6-desktop">
         <div class="content" style="overflow-x: auto;">
           <table class="table is-narrow is-fullwidth is-striped is-hoverable" style="margin: 0 auto;">
             <caption style="caption-side: top; text-align: center; font-weight: 600; margin-bottom: 0.75rem;">
-              Training metrics for varying $R$ values on the Fujita dataset.
+              Training metrics for varying R values on the Fujita dataset.
             </caption>
             <thead>
               <tr>
@@ -527,8 +516,8 @@ notably with a single input image.
                 <td>0.482</td>
                 <td>0.181</td>
                 <td>3,871,935</td>
-                <td>2.86 GB</td>
-                <td>5m 32s</td>
+                <td>2.86&nbsp;GB</td>
+                <td>5m&nbsp;32s</td>
               </tr>
               <tr>
                 <td>2</td>
@@ -536,8 +525,8 @@ notably with a single input image.
                 <td>0.565</td>
                 <td>0.153</td>
                 <td>630,822</td>
-                <td>1.86 GB</td>
-                <td>4m 50s</td>
+                <td>1.86&nbsp;GB</td>
+                <td>4m&nbsp;50s</td>
               </tr>
               <tr>
                 <td>3</td>
@@ -545,8 +534,8 @@ notably with a single input image.
                 <td>0.609</td>
                 <td>0.140</td>
                 <td>270,516</td>
-                <td>1.90 GB</td>
-                <td>4m 58s</td>
+                <td>1.90&nbsp;GB</td>
+                <td>4m&nbsp;58s</td>
               </tr>
               <tr>
                 <td>4</td>
@@ -554,8 +543,8 @@ notably with a single input image.
                 <td>0.612</td>
                 <td>0.141</td>
                 <td>160,407</td>
-                <td>1.97 GB</td>
-                <td>5m 14s</td>
+                <td>1.97&nbsp;GB</td>
+                <td>5m&nbsp;14s</td>
               </tr>
               <tr>
                 <td><strong>5</strong></td>
@@ -563,8 +552,8 @@ notably with a single input image.
                 <td><strong>0.620</strong></td>
                 <td><strong>0.137</strong></td>
                 <td>99,789</td>
-                <td>1.99 GB</td>
-                <td>5m 21s</td>
+                <td>1.99&nbsp;GB</td>
+                <td>5m&nbsp;21s</td>
               </tr>
               <tr>
                 <td>6</td>
@@ -572,8 +561,8 @@ notably with a single input image.
                 <td>0.602</td>
                 <td>0.144</td>
                 <td>65,878</td>
-                <td>2.01 GB</td>
-                <td>5m 24s</td>
+                <td>2.01&nbsp;GB</td>
+                <td>5m&nbsp;24s</td>
               </tr>
             </tbody>
           </table>
@@ -602,7 +591,7 @@ notably with a single input image.
                 <td>21.17</td>
                 <td>0.61</td>
                 <td>0.14</td>
-                <td>5m 36s</td>
+                <td>5m&nbsp;36s</td>
                 <td>49,555</td>
               </tr>
               <tr>
@@ -610,7 +599,7 @@ notably with a single input image.
                 <td>23.95</td>
                 <td>0.65</td>
                 <td>0.14</td>
-                <td>10m 33s</td>
+                <td>10m&nbsp;33s</td>
                 <td>55,591</td>
               </tr>
               <tr>
@@ -618,7 +607,7 @@ notably with a single input image.
                 <td>21.25</td>
                 <td>0.59</td>
                 <td>0.28</td>
-                <td>9m 48s</td>
+                <td>9m&nbsp;48s</td>
                 <td>94,063</td>
               </tr>
               <tr>
@@ -626,7 +615,7 @@ notably with a single input image.
                 <td>14.49</td>
                 <td>0.162</td>
                 <td>0.407</td>
-                <td>5m 07s</td>
+                <td>5m&nbsp;07s</td>
                 <td>38,573</td>
               </tr>
             </tbody>
@@ -659,7 +648,7 @@ notably with a single input image.
                 <br>
                 We further evaluate the renderings against existing plenoptic novel view synthesis approaches to highlight the benefit of training directly on raw plenoptic images.
             </p>
-            <img src="static/images/comp_existing.png" alt="comparison with existing methods" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
+            <img src="static/images/comp_existing.webp" alt="comparison with existing methods" loading="lazy" style="width: 100%; height: auto; border-radius: 8px;"/>
           </div>
         </div>
     </div>
@@ -708,20 +697,12 @@ OptiCalmar FER (1.060.H.000075).
         <span class="copy-text">Copy</span>
         </button>
       </div>
-      <!-- TODO -->
-       <p>
-        Comming soon: BibTeX citation for this paper will be available here.
-       </p>
-      <!-- <pre id="bibtex-code"><code>
-@inbook{ddibr_eccv_2026,
-    title={$\partial$DIBR: Differentiable Depth Image-based Rendering for Fast Novel View Synthesis},
-    author={Losfeld, Armand and Dury, Sarah and Lafruit, Gauthier and Teratani, Mehrdad and Bonatto, Daniele},
-    booktitle={Computer Vision – ECCV 2026}, 
-    publisher={Springer Nature}, 
-    year={2026},
-}
-      </code>
-      </pre> -->
+      <pre id="bibtex-code"><code>@inproceedings{bienfait2026plenogs,
+    title={{PlenoGS}: Direct {3D} {Gaussian} Splatting Training from Plenoptic Camera Images},
+    author={Bienfait, Alexandre and Dury, Sarah and Bonatto, Daniele},
+    booktitle={14th European Conference on Visual Information Processing (EUVIP)},
+    year={2026}
+}</code></pre>
     </div>
 </section>
 <!--End BibTex citation -->
